@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <PackageId>Wariguai</PackageId>
+    <Version>1.3.0</Version>
+    <Authors>Wariguai</Authors>
+    <Description>Bibliothèque officielle Wariguai pour C# / .NET : Payin, Payout, Liens de paiement, API SMS et Webhooks signés.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+</Project>
